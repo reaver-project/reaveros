@@ -6,9 +6,9 @@ set(REAVEROS_CMAKE_EXCLUDE "")
 
 set(REAVEROS_LLVM_REPO https://github.com/llvm/llvm-project)
 # Keep the tag, commit, and official release-asset digest in sync.
-set(REAVEROS_LLVM_TAG llvmorg-23.1.5)
-set(REAVEROS_LLVM_REVISION 392dfff97d29b59d77e5cac6d4b6ef2585fe7117)
-set(REAVEROS_LLVM_SOURCE_SHA256 fb50b1eac93ddeb3aa8dab4cfe324dff74f4a9c2bdee6160c9e36188f8d06a6e)
+set(REAVEROS_LLVM_TAG llvmorg-23.1.7)
+set(REAVEROS_LLVM_REVISION 6532c21545b74e8dbc62183785d397da73e2442e)
+set(REAVEROS_LLVM_SOURCE_SHA256 dad1251bcc0b96000c6dc68097b571b7de9794cb77c30c0adbd35d297de6923c)
 set(REAVEROS_LLVM_PATTERN llvmorg-[0-9]+\.[0-9]+\.[0-9]+)
 set(REAVEROS_LLVM_EXCLUDE llvmorg-.*-init)
 
